@@ -947,31 +947,4 @@ Kuma Adapter
 Uptime Kuma
 ```
 
-Laravel hanya perlu mengetahui endpoint Adapter seperti:
 
-```text
-GET  /monitors
-GET  /monitors/{id}/status
-POST /monitors
-POST /check
-```
-
-Hal ini juga memudahkan pengembangan karena perubahan komunikasi dengan Uptime Kuma dapat ditangani di Adapter tanpa mengubah banyak kode Laravel.
-
-````
-
-### Ada satu koreksi kecil sebelum kamu commit README
-
-Karena sebelumnya kita sudah memastikan **`uptime-kuma-api` versi 1.2.1**, bagian itu sudah saya sesuaikan.
-
-Dan untuk temanmu, saya sangat menyarankan README ini menjelaskan bahwa **Uptime Kuma bukan bagian dari repo `kuma-adapter`**. Mereka harus menjalankan tiga komponen secara terpisah:
-
-```text
-Uptime Kuma       → 3001
-Kuma Adapter      → 8001
-Laravel Backend   → 8000
-````
-
-Jadi temanmu tidak bingung mengira harus memasukkan source Uptime Kuma ke repository adapter.
-
-Kalau mau langsung dibuatkan file `README.md` yang siap kamu masukkan ke repo, saya juga bisa buatkan file-nya.
