@@ -1,13 +1,3 @@
-Bisa. Karena ini **README untuk temanmu yang akan mengambil/menjalankan project `kuma-adapter`**, saya sarankan README-nya menjelaskan 4 hal utama:
-
-1. Project ini sebenarnya untuk apa.
-2. Arsitektur dan hubungan dengan Laravel + Uptime Kuma.
-3. Cara menjalankan dari awal tanpa Docker.
-4. Cara push/update project ke Git.
-
-Berikut README yang bisa langsung kamu simpan sebagai `README.md` di `kuma-adapter`.
-
-````markdown
 # Kuma Adapter
 
 Adapter service untuk menghubungkan aplikasi Monitoring Laravel dengan Uptime Kuma.
